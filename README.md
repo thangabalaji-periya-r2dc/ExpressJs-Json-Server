@@ -4,8 +4,8 @@ Simple Tasks CRUD. `json-server` is the database (`db.json`), and a small Expres
 
 | Part | Port | Role |
 |------|------|------|
-| json-db (json-server) | 4000 | Database, `json-db/db.json` (`tasks`) |
-| tasks-service (Express) | 4002 | Tasks REST API |
+| json-db (json-server) | 3000 | Database, `json-db/db.json` (`tasks`) |
+| tasks-service (Express) | 4000 | Tasks REST API |
 
 ## Run
 ```bash
