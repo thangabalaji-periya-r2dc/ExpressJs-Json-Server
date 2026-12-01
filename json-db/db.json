@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Set up json-server",
+      "description": "Install json-server and start it on port 4000",
+      "status": "DONE",
+      "priority": "HIGH",
+      "createdAt": "2026-11-29T09:00:00.000Z",
+      "updatedAt": "2026-11-29T09:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Build tasks REST API",
+      "description": "Express service with CRUD endpoints on top of json-server",
+      "status": "IN_PROGRESS",
+      "priority": "MEDIUM",
+      "createdAt": "2026-11-29T09:45:00.000Z",
+      "updatedAt": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Test with Postman",
+      "description": "Verify create, read, update and delete",
+      "status": "TODO",
+      "priority": "LOW",
+      "createdAt": "2026-11-29T10:15:00.000Z",
+      "updatedAt": "2026-11-29T10:15:00.000Z"
+    },
+    {
+      "id": "cc49",
+      "title": "Write README",
+      "description": "Day 1 notes",
+      "status": "TODO",
+      "priority": "HIGH",
+      "createdAt": "2026-11-30T19:26:52.914Z",
+      "updatedAt": "2026-11-30T19:26:52.914Z"
+    }
+  ]
+}

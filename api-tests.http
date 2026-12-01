@@ -1,0 +1,58 @@
+### ---------- Step 1: json-server directly (port 3000) ----------
+
+### List tasks
+GET http://localhost:3000/tasks
+
+### Get one
+GET http://localhost:3000/tasks/1
+
+### Filter by status
+GET http://localhost:3000/tasks?status=TODO
+
+### Create
+POST http://localhost:3000/tasks
+Content-Type: application/json
+
+{ "title": "Direct create", "status": "TODO", "priority": "LOW" }
+
+### Update (PATCH)
+PATCH http://localhost:3000/tasks/1
+Content-Type: application/json
+
+{ "status": "DONE" }
+
+### Delete
+DELETE http://localhost:3000/tasks/4
+
+
+### ---------- Step 2: tasks-service REST API (port 4002) ----------
+
+### List tasks
+GET http://localhost:4000/api/tasks
+
+### Filter by status
+GET http://localhost:4000/api/tasks?status=IN_PROGRESS
+
+### Get one
+GET http://localhost:4000/api/tasks/1
+
+### Create
+POST http://localhost:4000/api/tasks
+Content-Type: application/json
+
+{ "title": "Write README", "description": "Day 1 notes", "priority": "HIGH" }
+
+### Update
+PUT http://localhost:4000/api/tasks/2
+Content-Type: application/json
+
+{ "title": "Build tasks REST API", "status": "DONE", "priority": "MEDIUM" }
+
+### Delete
+DELETE http://localhost:4000/api/tasks/3
+
+### Validation error (400)
+POST http://localhost:4000/api/tasks
+Content-Type: application/json
+
+{ "title": "" }
